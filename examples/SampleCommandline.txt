@@ -1,0 +1,1 @@
+python ..\pgn2tex\study_notable.py --mode study --template ..\pgn2tex\templates\book.tex lichess_study_stafford-gambit_by_wyggam_2020.10.04.pgn
