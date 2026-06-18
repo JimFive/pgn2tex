@@ -23,6 +23,7 @@ It uses [xskak](https://www.ctan.org/pkg/xskak) and [skak](https://www.ctan.org/
 #### Studies 
 ```
 > python pgn2tex/study.py --help
+> python pgn2tex/study_notable.py  : the notable version creates a columnar pdf instead of a table based pdf.
 usage: study.py [-h] [--mode {single,study}] [--players] [--template TEMPLATE] [--front-page FRONT_PAGE] [-o OUTPUT] file
 
 Convert a PGN file to a latex document. It is supposed to be used to create book from a study or a single game analysis.
